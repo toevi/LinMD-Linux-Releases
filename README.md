@@ -1,4 +1,4 @@
-# LinMD for Linux
+# LinMD for Linux (beta)
 
 A lightweight Markdown editor and viewer for Linux, packaged as a `.deb`. It opens in a rendered preview, with the
 editor one click away. The Linux edition of [WinMD](https://github.com/toevi/WinMD) for Windows. Free, no account,
@@ -8,6 +8,9 @@ no ads, works offline.
 - Preview with a table of contents, light and dark theme, find in the preview.
 - Export to PDF (through Chrome or Chromium) and to HTML.
 - Opens `.md` files from the file manager; English and Polish user interface.
+
+**Beta:** it works for daily use on the tested system, but it has not been tried on many others yet. Please report
+problems in [Issues](https://github.com/toevi/LinMD-Linux-Releases/issues).
 
 This repository holds only the releases; the source code is private.
 
